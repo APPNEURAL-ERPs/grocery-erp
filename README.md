@@ -1,3 +1,3 @@
-# Intellistra-Grocery
+# grocery-erp
 
 Grocery ERP — powered by APPNEURAL
